@@ -1,0 +1,3 @@
+This notebook uses the Kaggle Breast Cancer dataset to simulate predictive analytics for resource allocation. We defined three priority levels—High, Medium, and Low—based on diagnosis and tumor size, then trained a Random Forest model to classify cases accordingly. The model was evaluated using accuracy and F1-score, achieving strong performance.
+
+These results demonstrate how machine learning can support efficient case prioritization and improve decision-making in resource management.

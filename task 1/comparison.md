@@ -1,0 +1,6 @@
+Manual Implementation:
+The manually written version is straightforward and easy to follow. It uses Python’s built-in sorted() function, which is efficient with a time complexity of O(n log n) and great for learning how sorting works in Python. However, it’s limited in flexibility: it doesn’t support reverse sorting, and it includes no error handling, which reduces its usefulness outside of simple demonstrations.
+
+AI-Suggested Implementation:
+The AI-generated version introduces a more practical design. It adds error handling and a reverse-sorting option, making it better suited for real-world development. Using .get() also helps avoid common runtime errors when some dictionaries don’t contain the target key. In terms of performance, both approaches are effectively identical because they rely on Python’s optimized sorted() function.
+Overall, while the manual implementation is clean and educational, the AI-enhanced version is more robust, feature-rich, and resilient to messy or unpredictable data—demonstrating how AI tools can elevate productivity by anticipating real-world edge cases and developer needs.
